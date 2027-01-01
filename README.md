@@ -11,7 +11,6 @@
 <a href="https://mahsook.vercel.app"><img src="https://img.shields.io/badge/Portfolio-mahsook.vercel.app-0B0F1A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/mahsook"><img src="https://img.shields.io/badge/LinkedIn-mahsook-0A66C2?style=flat-square" alt="LinkedIn"/></a>
 <a href="https://instagram.com/mahso_ok3"><img src="https://img.shields.io/badge/Instagram-mahso__ok3-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:mahsook.tech@gmail.com"><img src="https://img.shields.io/badge/Email-mahsook.tech@gmail.com-6C3483?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=mahsook3&style=flat-square&color=0078D4&label=PROFILE+VIEWS" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/mahsook3?style=flat-square&color=6C3483&label=FOLLOWERS" alt="Followers"/>
 
